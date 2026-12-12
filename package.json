@@ -1,0 +1,26 @@
+{
+  "name": "@ariaproof/cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & CI/CD helper for AriaProof \u2014 rendered-DOM WCAG 2.2 AA & European Accessibility Act (EAA) scanner with VPAT 2.5 INT reports.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://ariaproof.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthonymorey/ariaproof-cli.git"
+  },
+  "bin": {
+    "ariaproof": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "wcag-2-2",
+    "european-accessibility-act",
+    "eaa"
+  ]
+}
